@@ -1,12 +1,12 @@
 {
-  "verificato": "2026-11-23",
+  "verificato": "2026-11-30",
   "bandi": [
     {
       "id": "accordi-innovazione-automotive",
       "agevolazione": "Contributo alla spesa fino al 50% o 25% dei costi secondo la tipologia, più finanziamento agevolato facoltativo.",
       "apertura": "2026-11-25",
       "beneficiari": "Imprese della filiera automotive con progetti di ricerca e sviluppo da 5 a 40 milioni di euro, anche in partenariato.",
-      "dotazione": "631,02 milioni di euro (DPCM 10/06/2026), di cui il 40% (circa 252 milioni) riservato al Mezzogiorno",
+      "dotazione": "631,02 milioni di euro (DPCM 10/06/2026), di cui il 40% (circa 252 milioni) riservato al Mezzogiorno. Secondo fonti di stampa, dal 26/11/2026 le risorse per i progetti fuori dal Mezzogiorno sono esaurite.",
       "ente": "MIMIT",
       "es_agevolazione": "Sulla quota di progetto della PMI barese, pari a 3 milioni di euro: contributo fino al 50% sulla parte di ricerca industriale e fino al 25% sullo sviluppo sperimentale, più l'eventuale finanziamento agevolato sulla parte restante.",
       "es_beneficiari": "Un'impresa barese di componenti elettronici che, insieme a un costruttore del Nord e a un'università, presenta un progetto di ricerca da 12 milioni di euro sui sistemi di ricarica può partecipare. Non può partecipare da sola con un progetto da 1 milione, sotto la soglia minima di 5 milioni.",
@@ -14,7 +14,7 @@
       "link": "https://www.mimit.gov.it/it/incentivi",
       "livello": "Nazionale",
       "modalita": "Precompilazione dall'11/11/2026, invio dalle 10:00 del 25/11/2026.",
-      "note": "Adatto solo a progetti strutturati o a PMI in partenariato con imprese più grandi. Sportello valutativo in ordine cronologico fino a esaurimento: le imprese pugliesi beneficiano della riserva del 40% per il Mezzogiorno.",
+      "note": "Adatto solo a progetti strutturati o a PMI in partenariato con imprese più grandi. Sportello valutativo in ordine cronologico fino a esaurimento. Secondo fonti di stampa dal 26/11/2026 si accettano solo progetti realizzati nel Mezzogiorno: per le imprese pugliesi lo sportello resta utilizzabile, ma conviene presentare al più presto e verificare sulla pagina MIMIT la disponibilità residua.",
       "regime": "GBER",
       "req": {
         "dim": [
@@ -58,15 +58,15 @@
       "agevolazione": "Contributo a fondo perduto pari all'80% dei costi ammissibili, fino a 140.000 euro.",
       "apertura": "2026-11-25",
       "beneficiari": "Micro, piccole e medie imprese con sede legale e operativa in Italia, titolari o licenziatarie di brevetto.",
-      "dotazione": "20 milioni di euro",
+      "dotazione": "20 milioni di euro, esauriti nel giorno di apertura (25/11/2026)",
       "ente": "MIMIT – gestione Invitalia",
       "es_agevolazione": "Progetto di valorizzazione da 100.000 euro: contributo dell'80%, pari a 80.000 euro. Con un progetto da 200.000 euro l'80% sarebbe 160.000 euro, ma il contributo si ferma al massimo di 140.000 euro.",
       "es_beneficiari": "Una piccola impresa meccanica di Casarano, titolare di un brevetto italiano su un sistema di chiusura per serramenti, vuole metterlo in produzione: può partecipare. Non può partecipare una grande impresa, né una persona fisica titolare del brevetto senza un'impresa.",
       "es_spese": "Ammessi: studio di fattibilità per l'industrializzazione, progettazione del prototipo affidata a un ingegnere esterno, consulenza per cedere il brevetto in licenza. Non ammessi: acquisto dei macchinari per la produzione e stipendi del personale interno.",
       "link": "https://www.invitalia.it/incentivi-e-strumenti/brevetti-2026",
       "livello": "Nazionale",
-      "modalita": "Domanda online dall'area riservata Invitalia dalle 12:00 del 25/11/2026; poi nei giorni lavorativi dalle 10 alle 18, fino a esaurimento risorse.",
-      "note": "Dotazione contenuta rispetto alla domanda storica: le risorse si esauriscono di solito nei primi giorni. Verificare con il cliente la titolarità del brevetto e la data di deposito/concessione richiesta dal decreto.",
+      "modalita": "Sportello aperto dalle 12:00 del 25/11/2026 e chiuso dal 26/11/2026 per esaurimento delle risorse (decreto direttoriale MIMIT del 25/11/2026).",
+      "note": "Sportello chiuso: le risorse sono finite in poche ore. Le domande inviate oltre la copertura restano sospese e possono essere finanziate solo se si liberano economie dalle istruttorie; secondo alcune fonti decadono se entro sei mesi non si liberano fondi. Per i clienti che non hanno fatto in tempo, valutare Disegni+ o Marchi+ se pertinenti e preparare la pratica in anticipo per la prossima edizione.",
       "regime": "De minimis",
       "req": {
         "dim": [
@@ -99,7 +99,7 @@
           "brevetto"
         ]
       },
-      "scadenza": null,
+      "scadenza": "2026-11-25",
       "sospeso": false,
       "spese": "Servizi specialistici per la valorizzazione economica del brevetto (industrializzazione, organizzazione e sviluppo, trasferimento tecnologico).",
       "territorio": "Italia",
@@ -1715,6 +1715,48 @@
       "territorio": "Puglia",
       "tipo": "Misto",
       "titolo": "TecnoNidi"
+    },
+    {
+      "id": "trasformazioni-per-taranto",
+      "agevolazione": "Contributo a fondo perduto fino al 50% delle spese ammissibili. Progetti da 10.000 a 360.000 euro per l'impresa singola e fino a 540.000 euro per i raggruppamenti.",
+      "apertura": "2025-10-27",
+      "beneficiari": "Micro, piccole e medie imprese con sede operativa nella provincia di Taranto, singole o in raggruppamento, con progetti di innovazione e trasformazione digitale.",
+      "dotazione": "8 milioni di euro, ripartiti tra 2026 e 2027",
+      "ente": "Regione Puglia (PN JTF Italia 2021-2027)",
+      "es_agevolazione": "Progetto da 120.000 euro: contributo fino al 50%, cioè fino a 60.000 euro. Con un progetto da 400.000 euro di un'impresa singola si considera solo il massimo di 360.000 euro, quindi il contributo arriva al massimo a 180.000 euro (360.000 × 50%).",
+      "es_beneficiari": "Una SRL di Martina Franca che produce mobili, attiva da 8 anni, vuole introdurre un configuratore online e un gestionale per la produzione: può partecipare. È esclusa un'impresa analoga con sede e unità operativa a Brindisi, perché fuori dalla provincia di Taranto.",
+      "es_spese": "Ammessi, se previsti dall'avviso: consulenza per riorganizzare i processi in chiave digitale, licenze del software gestionale, sviluppo della piattaforma di vendita online. Non ammessi: spese di funzionamento ordinario come affitto e stipendi non legati al progetto, e l'IVA recuperabile.",
+      "link": "https://www.regione.puglia.it/web/trasformazione-digitale/-/avviso-pubblico-trasformazioni-per-taranto-interventi-di-supporto-ai-processi-di-innovazione-e-diversificazione-del-tessuto-economico-produttivo-",
+      "livello": "Regione Puglia",
+      "modalita": "Domanda online sul portale sistema.puglia.it, sezione TrasformazioniPerTaranto, a sportello fino a esaurimento fondi. Avviso approvato con D.D. n. 324 del 25/09/2025 (BURP n. 79 del 02/10/2025).",
+      "note": "Le fonti non concordano sulla scadenza: più schede indicano le ore 14:00 del 31/12/2026, mentre la scheda della Camera di commercio Brindisi-Taranto riporta il 31/10/2026. Prima di preparare la pratica verificare su sistema.puglia.it che lo sportello sia ancora aperto e che ci siano fondi. Diverso dall'avviso Trasformazioni regionale, che risulta sospeso dal 2025.",
+      "regime": "Non indicato nelle fonti consultate",
+      "req": {
+        "dim": [
+          "micro",
+          "piccola",
+          "media"
+        ],
+        "finalita": [
+          "digitale",
+          "consulenza"
+        ],
+        "max": 360000,
+        "min": 10000,
+        "stima": {
+          "fp": 0.5,
+          "fp_max": 180000
+        },
+        "terr": [
+          "TA"
+        ]
+      },
+      "scadenza": "2026-12-31",
+      "sospeso": false,
+      "spese": "Servizi e tecnologie per l'innovazione digitale e la diversificazione dell'attività (consulenze specialistiche, soluzioni software e digitali). Elenco dettagliato da verificare nell'avviso.",
+      "territorio": "Provincia di Taranto",
+      "tipo": "Fondo perduto",
+      "titolo": "Trasformazioni per Taranto"
     },
     {
       "id": "unioncamere-conciliazione",
