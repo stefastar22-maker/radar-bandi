@@ -1,5 +1,5 @@
 {
-  "verificato": "2026-11-30",
+  "verificato": "2026-12-07",
   "bandi": [
     {
       "id": "accordi-innovazione-automotive",
@@ -272,14 +272,14 @@
       "agevolazione": "Fondo perduto del 70% delle spese: 2.000, 2.500 o 4.000 euro per persona, massimo due persone.",
       "apertura": null,
       "beneficiari": "Imprese della circoscrizione di Bari che assumono diplomati ITS Academy.",
-      "dotazione": "Non indicata nelle fonti consultate",
+      "dotazione": "50.000 euro (dato riportato da portali specializzati, da verificare sul bando)",
       "ente": "Camera di Commercio di Bari",
       "es_agevolazione": "Per una persona con un contributo massimo di 4.000 euro e 5.000 euro di spese: contributo del 70%, pari a 3.500 euro. Con due assunzioni il contributo raddoppia, sempre entro il massimale per persona.",
       "es_beneficiari": "Un'azienda di meccatronica di Bari che assume un diplomato ITS Academy può partecipare. Non può partecipare per l'assunzione di una persona che non ha il diploma ITS.",
       "es_spese": "Da verificare sul testo del bando: in genere i costi legati all'inserimento del diplomato in azienda. Non ammesse: assunzioni di persone non diplomate ITS.",
       "link": "https://www.ba.camcom.it/bari/bandi-per-sostegno-alle-imprese?v=elenco",
       "livello": "Camera di commercio",
-      "modalita": "Domande entro le 12:00 del 15/12/2026 su ReStart.",
+      "modalita": "Domande entro le 12:00 del 15/12/2026 su ReStart; possibile chiusura anticipata per esaurimento dei fondi.",
       "note": "Verificare la tipologia di contratto ammessa.",
       "regime": "De minimis",
       "req": {
@@ -395,18 +395,18 @@
     },
     {
       "id": "cciaa-foggia-accesso-finanza",
-      "agevolazione": "Contributo a fondo perduto per consulenze specialistiche, fino a 3.000 euro, con spesa minima di 1.500 euro. Premialità di 250 euro per imprese femminili, con rating di legalità o certificazione di parità di genere. Percentuale di copertura non indicata nelle fonti consultate.",
+      "agevolazione": "Contributo a fondo perduto del 70% delle spese per consulenze specialistiche, fino a 3.000 euro, con spesa minima di 1.500 euro. Premialità di 250 euro per imprese femminili, con rating di legalità o certificazione di parità di genere.",
       "apertura": "2026-11-24",
       "beneficiari": "Micro, piccole e medie imprese di tutti i settori con sede legale o unità locale in provincia di Foggia, attive, in regola con Registro imprese, contributi e diritto annuale.",
       "dotazione": "Non indicato nelle fonti consultate",
       "ente": "Camera di Commercio di Foggia",
-      "es_agevolazione": "La percentuale di copertura non è indicata nelle fonti consultate: va letta nel bando. Si sa solo che la spesa minima è 1.500 euro e il contributo massimo 3.000 euro, più 250 euro di premialità per un'impresa femminile (massimo teorico 3.250 euro).",
+      "es_agevolazione": "Consulenza da 4.000 euro per business plan e pratica di garanzia: il 70% sarebbe 2.800 euro, sotto il tetto di 3.000 euro; con la premialità per impresa femminile si arriva a 3.050 euro. Con una consulenza da 5.000 euro il 70% sarebbe 3.500 euro, ma il contributo si ferma a 3.000 euro (3.250 con premialità).",
       "es_beneficiari": "Una SRL agricola di Cerignola che vuole farsi assistere nel preparare il rating bancario e una domanda di garanzia per un mutuo può partecipare. È esclusa un'impresa con sede e unità locali solo a Bari.",
       "es_spese": "Ammessi: consulenza di un professionista esterno per analisi finanziaria, business plan per la banca, pratica di garanzia o di accesso a strumenti agevolati. Non ammessi (da verificare sul bando): costi del personale interno e spese per la normale tenuta della contabilità.",
-      "link": "https://www.fg.camcom.it/",
+      "link": "https://www.fg.camcom.it/contributi-alle-imprese-2026",
       "livello": "Camera di commercio",
-      "modalita": "Precompilazione su ReStart dal 13/11/2026; invio domande dalle 11:00 del 24/11/2026. Termine di chiusura non confermato dalle fonti ufficiali (un portale privato indica il 29/12/2026).",
-      "note": "Sportello probabilmente in ordine cronologico: preparare la domanda in precompilazione per inviarla il 24/11. Verificare sul bando la percentuale di contributo e la scadenza.",
+      "modalita": "Domande su ReStart dalle 11:00 del 24/11/2026 alle 16:00 del 29/12/2026, in ordine cronologico di arrivo fino a esaurimento dei fondi.",
+      "note": "Percentuale del 70% e scadenza del 29/12 riportate da più portali specializzati che rimandano alla pagina camerale 'Contributi alle imprese 2026': ricontrollare sul bando prima dell'invio. Sportello in ordine di arrivo: non aspettare la scadenza.",
       "regime": "Non indicato nelle fonti consultate",
       "req": {
         "dim": [
@@ -420,14 +420,15 @@
         ],
         "min": 1500,
         "stima": {
+          "fp": 0.7,
           "fp_max": 3000,
-          "nota": "Fino a 3.000 euro, più 250 euro di premialità; percentuale non indicata nelle fonti."
+          "nota": "70% fino a 3.000 euro, più 250 euro di premialità."
         },
         "terr": [
           "FG"
         ]
       },
-      "scadenza": null,
+      "scadenza": "2026-12-29",
       "sospeso": false,
       "spese": "Servizi di consulenza specialistica per l'accesso alla finanza.",
       "territorio": "Provincia di Foggia",
@@ -923,15 +924,15 @@
       "agevolazione": "Misura A (marchi UE presso EUIPO): fino all'80% delle spese, max 6.000 euro per marchio. Misura B (marchi internazionali WIPO): fino al 90%, max 9.000 euro per marchio. Massimo 25.000 euro per impresa. +5 punti percentuali con certificazione di parità di genere.",
       "apertura": "2026-12-03",
       "beneficiari": "PMI con sede legale e operativa in Italia, iscritte e attive al Registro imprese, con DURC regolare, polizza catastrofale e titolari del marchio.",
-      "dotazione": "Circa 2 milioni di euro",
+      "dotazione": "Circa 2 milioni di euro, esauriti nel giorno di apertura (3/12/2026)",
       "ente": "MIMIT – gestione Unioncamere",
       "es_agevolazione": "Marchio UE con 5.000 euro di spese (grafica, ricerca di anteriorità, tasse EUIPO): contributo dell'80%, pari a 4.000 euro. Estensione dello stesso marchio a Stati Uniti e Giappone tramite WIPO, con 8.000 euro di spese: contributo del 90%, pari a 7.200 euro. Totale 11.200 euro, sotto il tetto di 25.000 euro per impresa.",
       "es_beneficiari": "Un'azienda olearia di Bitonto (PMI) che a gennaio 2025 ha registrato il proprio marchio presso l'EUIPO per vendere in tutta l'UE può partecipare con la Misura A. Se invece il marchio è intestato al titolare come persona fisica e non all'impresa, la domanda non è ammessa.",
       "es_spese": "Ammessi: progettazione del logo da parte di un'agenzia grafica, ricerca di anteriorità, tasse di deposito EUIPO e WIPO, assistenza legale per un'opposizione. Non ammessi: spese sostenute prima del 1° giugno 2023 e la stampa di etichette o confezioni con il nuovo marchio.",
-      "link": "https://www.marchipiu2026.it",
+      "link": "https://www.mimit.gov.it/it/incentivi/marchi-2026",
       "livello": "Nazionale",
-      "modalita": "Domanda online su www.marchipiu2026.it dalle 12:00 alle 18:00 del 3/12/2026, a sportello in ordine cronologico fino a esaurimento.",
-      "note": "Le spese sono già sostenute: raccogliere fatture, quietanze e copia della registrazione prima dell'apertura. Sportello di fatto a click day.",
+      "modalita": "Sportello aperto dalle 12:00 del 3/12/2026 su www.marchipiu2026.it e chiuso dal 4/12/2026 per esaurimento delle risorse (decreto direttoriale MIMIT del 3/12/2026).",
+      "note": "Sportello chiuso: i fondi sono finiti in un giorno. Per chi ha inviato la domanda, seguire l'istruttoria di Unioncamere e tenere pronte fatture e quietanze. Per gli altri clienti conservare la documentazione in vista di una eventuale nuova edizione; nessuna riapertura annunciata nelle fonti consultate.",
       "regime": "De minimis",
       "req": {
         "dim": [
@@ -964,7 +965,7 @@
           "marchio"
         ]
       },
-      "scadenza": null,
+      "scadenza": "2026-12-03",
       "sospeso": false,
       "spese": "Progettazione grafica del marchio, assistenza al deposito, ricerche di anteriorità, assistenza legale per opposizioni, tasse di deposito e registrazione presso EUIPO, UIBM e WIPO, sostenute dal 1° giugno 2023.",
       "territorio": "Italia",
@@ -1395,8 +1396,8 @@
       "es_spese": "Ammessi: forni e abbattitori nuovi, opere murarie per il nuovo laboratorio entro i limiti del bando, software gestionale e, per le imprese costituite da meno di 3 anni, una parte del capitale circolante (materie prime, utenze). Non ammessi: acquisto dell'immobile e beni usati.",
       "link": "https://www.invitalia.it/per-le-imprese/incentivi-e-strumenti",
       "livello": "Nazionale",
-      "modalita": "Sportello senza scadenza, valutazione in ordine cronologico con colloquio.",
-      "note": "Ricordare al cliente che il fondo perduto non è più disponibile: la misura resta interessante per il tasso zero su durate lunghe.",
+      "modalita": "Sportello chiuso alle 12:00 del 1/12/2026 per imminente esaurimento delle risorse (avviso MIMIT del 23/11/2026). Le domande già inviate senza copertura possono essere sospese.",
+      "note": "Dal 1/12/2026 non si possono presentare nuove domande. La circolare prevede che il Ministero possa riaprire i termini con un nuovo avviso se arrivano altre risorse: tenere pronti i progetti dei clienti giovani o donne e monitorare i siti MIMIT e Invitalia. Per chi ha già inviato, verificare con Invitalia se la domanda è coperta.",
       "regime": "GBER / de minimis",
       "req": {
         "dim": [
@@ -1435,7 +1436,7 @@
           "donne"
         ]
       },
-      "scadenza": null,
+      "scadenza": "2026-12-01",
       "sospeso": false,
       "spese": "Investimenti materiali e immateriali, opere murarie entro i limiti del bando, capitale circolante per le imprese fino a 3 anni.",
       "territorio": "Italia",
