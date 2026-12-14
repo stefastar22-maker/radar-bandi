@@ -1,5 +1,5 @@
 {
-  "verificato": "2026-12-07",
+  "verificato": "2026-12-14",
   "bandi": [
     {
       "id": "accordi-innovazione-automotive",
@@ -706,6 +706,52 @@
       "territorio": "Italia",
       "tipo": "Misto",
       "titolo": "Contratto di sviluppo"
+    },
+    {
+      "id": "contributo-giornali-comuni-senza-edicole-2026",
+      "agevolazione": "Contributo pari all'80% delle spese sostenute nel 2025, fino a 4.500 euro.",
+      "apertura": "2027-01-19",
+      "beneficiari": "Attività commerciali che vendono quotidiani e periodici in modo non prevalente in comuni privi di edicole, secondo l'elenco basato sui dati del Registro imprese al 12/01/2027.",
+      "dotazione": "Non indicato nelle fonti consultate",
+      "ente": "Presidenza del Consiglio – Dipartimento per l'informazione e l'editoria",
+      "es_agevolazione": "Spese 2025 ammissibili di 5.000 euro: 80% = 4.000 euro, sotto il tetto di 4.500. Con spese di 7.000 euro l'80% sarebbe 5.600 euro, ma il contributo si ferma a 4.500 euro.",
+      "es_beneficiari": "Un tabacchino ditta individuale di un piccolo comune del Salento senza edicole, che vende anche quotidiani, può partecipare. È esclusa un'edicola vera e propria di Lecce: è un punto vendita prevalente e il comune ha edicole.",
+      "es_spese": "Le voci ammesse non sono riportate nelle fonti consultate: verificarle sul decreto del 3/11/2026. In ogni caso contano solo spese del 2025 documentate da fattura e pagate in modo tracciabile.",
+      "link": "https://www.informazioneeditoria.gov.it",
+      "livello": "Nazionale",
+      "modalita": "Domanda online su impresainungiorno.gov.it dalle ore 10 del 19/01/2027 al 18/02/2027, con SPID, CIE o CNS.",
+      "note": "Misura diversa dal bonus edicole (che scade il 22/12/2026). Controllare che il comune del cliente sia nell'elenco ufficiale dei comuni senza edicole prima di preparare la domanda e raccogliere già ora le fatture 2025.",
+      "regime": "Non indicato nelle fonti consultate",
+      "req": {
+        "dim": [
+          "micro",
+          "piccola?"
+        ],
+        "finalita": [
+          "liquidita"
+        ],
+        "stima": {
+          "fp": 0.8,
+          "fp_max": 4500,
+          "nota": "Su spese 2025."
+        },
+        "terr": [
+          "BA",
+          "BT",
+          "BR",
+          "FG",
+          "LE",
+          "TA",
+          "SUD",
+          "NORD"
+        ]
+      },
+      "scadenza": "2027-02-18",
+      "sospeso": false,
+      "spese": "Spese 2025 indicate dal decreto attuativo del 3/11/2026. Dettaglio non indicato nelle fonti consultate.",
+      "territorio": "Comuni italiani senza edicole (elenco ufficiale pubblicato prima dell'apertura)",
+      "tipo": "Fondo perduto",
+      "titolo": "Contributo punti vendita giornali nei comuni senza edicole 2026"
     },
     {
       "id": "cultura-cresce",
@@ -1552,6 +1598,52 @@
       "titolo": "SIMEST – Fondo 394/81 internazionalizzazione"
     },
     {
+      "id": "smart-start-partenariato-germania",
+      "agevolazione": "Secondo le fonti di stampa, agevolazioni fino al 40% al Sud e al 30% nel resto d'Italia, con finanziamento a tasso zero; alcune fonti riportano coperture fino al 90% delle spese. Percentuali e massimali da verificare sulla circolare MIMIT del 25/11/2026.",
+      "apertura": "2026-12-15",
+      "beneficiari": "Startup innovative italiane che realizzano un progetto in partenariato con un'impresa tedesca, nell'ambito della dichiarazione d'intenti Italia-Germania del 23/01/2026. Il partner tedesco si finanzia a parte con il programma nazionale tedesco ZIM.",
+      "dotazione": "Non indicato nelle fonti consultate",
+      "ente": "MIMIT – Invitalia",
+      "es_agevolazione": "Se la circolare confermasse il 40% per il Sud, su un progetto di 300.000 euro della startup barese l'agevolazione sarebbe di 120.000 euro (300.000 × 40%). Le percentuali non sono confermate da fonti ufficiali: rifare il calcolo sul testo della circolare.",
+      "es_beneficiari": "Una startup innovativa SRL di Bari, iscritta alla sezione speciale da un anno, che sviluppa sensori per l'agricoltura di precisione insieme a una PMI tedesca può partecipare. Non può partecipare la stessa startup se lavora da sola o con un partner francese, perché questa linea richiede un partner tedesco.",
+      "es_spese": "Probabilmente ammessi, come nella misura base: attrezzature e software per il prototipo, personale dedicato al progetto, consulenze tecniche. Da escludere salvo diversa indicazione: spese sostenute dal partner tedesco e costi non legati al progetto comune.",
+      "link": "https://www.invitalia.it/per-le-imprese/incentivi-e-strumenti",
+      "livello": "Nazionale",
+      "modalita": "Domanda online sulla piattaforma Invitalia dal 15/12/2026.",
+      "note": "Serve un accordo di partenariato già definito con un'impresa tedesca che presenti domanda allo ZIM. Le fonti non concordano sulle percentuali: leggere la circolare del 25/11/2026 prima di fare preventivi al cliente. Per i progetti ordinari senza partner estero resta la scheda Smart&Start Italia.",
+      "regime": "Non indicato nelle fonti consultate",
+      "req": {
+        "dim": [
+          "micro",
+          "piccola"
+        ],
+        "finalita": [
+          "ricerca",
+          "digitale",
+          "beni"
+        ],
+        "terr": [
+          "BA",
+          "BT",
+          "BR",
+          "FG",
+          "LE",
+          "TA",
+          "SUD",
+          "NORD"
+        ],
+        "tutti": [
+          "startup"
+        ]
+      },
+      "scadenza": null,
+      "sospeso": false,
+      "spese": "Spese della startup italiana per la propria parte del progetto comune. Dettaglio non indicato nelle fonti consultate: verificare sulla circolare.",
+      "territorio": "Italia (condizioni migliori al Sud)",
+      "tipo": "Misto",
+      "titolo": "Smart&Start Italia – progetti con imprese tedesche"
+    },
+    {
       "id": "smart-start",
       "agevolazione": "Finanziamento a tasso zero dell'80% delle spese (90% per imprese femminili, giovanili o con dottore di ricerca). Al Centro-Sud, conversione del 30% in fondo perduto.",
       "apertura": null,
@@ -1623,8 +1715,8 @@
       "es_spese": "Ammessi: arredi, macchina del caffè professionale, impianti e capitale circolante secondo l'avviso. Non ammessi: beni usati e spese non collegate al programma.",
       "link": "https://pugliasviluppo.eu/it",
       "livello": "Regione Puglia",
-      "modalita": "Sportello senza scadenza. Numero record di domande nei primi giorni.",
-      "note": "Il 25% diventa a fondo perduto solo se si raggiungono gli obiettivi: spiegarlo bene al cliente.",
+      "modalita": "Sportello a ordine cronologico senza scadenza fissa. Ricezione di nuove domande sospesa (determina Puglia Sviluppo n. 58 del 3/12/2026 su indirizzo della DGR 1780/2026), con ultimo termine prorogato alle ore 24 del 9/12/2026.",
+      "note": "Sportello sospeso in attesa di nuove risorse: la Regione sta valutando un rifinanziamento con altri fondi JTF. Tenere pronti preventivi e business plan dei clienti di Taranto per una eventuale riapertura. Il 25% diventa a fondo perduto solo se si raggiungono gli obiettivi: spiegarlo bene al cliente.",
       "regime": "De minimis / GBER",
       "req": {
         "dim": [
@@ -1648,7 +1740,7 @@
         ]
       },
       "scadenza": null,
-      "sospeso": false,
+      "sospeso": true,
       "spese": "Investimenti e capitale circolante secondo l'avviso.",
       "territorio": "Provincia di Taranto",
       "tipo": "Misto",
