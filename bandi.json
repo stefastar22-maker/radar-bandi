@@ -1,5 +1,5 @@
 {
-  "verificato": "2026-12-14",
+  "verificato": "2026-12-21",
   "bandi": [
     {
       "id": "accordi-innovazione-automotive",
@@ -812,15 +812,15 @@
       "agevolazione": "Contributo dell'80% delle spese ammissibili (85% con certificazione di parità di genere), fino a 60.000 euro.",
       "apertura": "2026-12-17",
       "beneficiari": "Micro, piccole e medie imprese con sede in Italia, titolari di disegno o modello registrato presso UIBM, EUIPO o WIPO.",
-      "dotazione": "Circa 10 milioni di euro",
+      "dotazione": "Circa 10 milioni di euro, esauriti: sportello chiuso dal 18/12/2026",
       "ente": "MIMIT – gestione Unioncamere",
       "es_agevolazione": "Progetto da 40.000 euro tra prototipi, stampi e consulenza di marketing: contributo dell'80%, pari a 32.000 euro, che sale a 34.000 euro (85%) se l'impresa ha la certificazione di parità di genere. Vanno rispettati anche i tetti fissati per ogni categoria di spesa.",
       "es_beneficiari": "Un'impresa artigiana di arredo di Martina Franca che nel 2024 ha registrato presso l'EUIPO il disegno di una nuova sedia può partecipare. Non può partecipare per un disegno registrato prima del 2023 o non più in vigore.",
       "es_spese": "Ammessi: realizzazione del prototipo e dello stampo della sedia, consulenza tecnica per la certificazione di resistenza, piano di marketing per il lancio. Non ammessi: materie prime per la produzione di serie e spese per il personale interno.",
       "link": "https://www.disegnipiu2026.it",
       "livello": "Nazionale",
-      "modalita": "Domanda online su www.disegnipiu2026.it dalle 12:00 del 17/12/2026, sportello in ordine cronologico fino a esaurimento. Progetto da realizzare entro 9 mesi dalla concessione; fatture con CUP e pagamenti tracciabili.",
-      "note": "Dati su massimali e spese desunti dall'edizione precedente: verificare il decreto 2026 prima di proporlo. Obbligatoria la polizza contro eventi catastrofali.",
+      "modalita": "Domanda online su www.disegnipiu2026.it dalle 12:00 del 17/12/2026, in ordine cronologico. Lo sportello è stato chiuso dal 18/12/2026 per esaurimento delle risorse (decreto direttoriale MIMIT del 17/12/2026).",
+      "note": "Fondi esauriti già nel primo giorno: le domande inviate restano in istruttoria in ordine di arrivo, nuove domande non più possibili. Per i clienti rimasti fuori conviene preparare la documentazione (registrazione del disegno, preventivi) per la prossima edizione, che storicamente si esaurisce in poche ore: inviare la domanda nei primi minuti.",
       "regime": "De minimis",
       "req": {
         "dim": [
@@ -854,7 +854,7 @@
           "disegno"
         ]
       },
-      "scadenza": null,
+      "scadenza": "2026-12-17",
       "sospeso": false,
       "spese": "Prototipi e stampi, consulenze tecniche per produzione e certificazioni, consulenze di mercato e business plan, layout grafici e di comunicazione, consulenze legali per anticontraffazione o licenze.",
       "territorio": "Italia",
@@ -1488,6 +1488,61 @@
       "territorio": "Italia",
       "tipo": "Finanziamento agevolato",
       "titolo": "ON – Oltre Nuove imprese a tasso zero"
+    },
+    {
+      "id": "pmi-filiera-moda-2027",
+      "agevolazione": "Mix di contributo a fondo perduto e finanziamento agevolato, entro un tetto complessivo del 75% delle spese. Secondo fonti di stampa: finanziamento pari al 20% delle spese; contributo del 20% per le piccole e del 10% per le medie imprese, che può salire fino al 50% in regime de minimis. Verificare le percentuali sul decreto.",
+      "apertura": "2027-01-28",
+      "beneficiari": "PMI della filiera moda, tessile e accessori (codici ATECO indicati nel decreto), anche in forma congiunta. Una sola domanda per impresa.",
+      "dotazione": "100 milioni di euro (Fondo per la crescita sostenibile), con riserva del 25% per micro e piccole imprese e una quota per i programmi nel Mezzogiorno (entità non univoca nelle fonti consultate)",
+      "ente": "MIMIT – gestione Invitalia",
+      "es_agevolazione": "Piccola impresa con programma da 1.000.000 di euro: con le percentuali riportate dalla stampa riceverebbe 200.000 euro di contributo (20%) più 200.000 euro di finanziamento agevolato (20%), cioè 400.000 euro di aiuti, ben sotto il tetto del 75% (750.000 euro). Una media impresa con lo stesso programma avrebbe 100.000 euro di contributo (10%) più 200.000 di finanziamento. Percentuali da confermare sul decreto.",
+      "es_beneficiari": "Un calzaturificio di Casarano (LE), Srl con 40 dipendenti attiva da 20 anni, che vuole investire 1,5 milioni in nuove linee di taglio e cucitura automatizzate può partecipare. È esclusa una piccola sartoria di Lecce con un progetto da 150.000 euro: non raggiunge la soglia minima di 1 milione (né i 200.000 euro per impresa di un progetto congiunto).",
+      "es_spese": "Ammessi: macchinari per taglio laser e cucitura, software gestionale per la tracciabilità della filiera, consulenza per riorganizzare la produzione (entro il 40%) e corsi per il personale (entro il 20%). Non ammessi: acquisto di materie prime per la produzione corrente, beni usati e spese di gestione ordinaria.",
+      "link": "https://www.mimit.gov.it/it/notizie-stampa/moda-mimit-100-mln-per-sostenere-lo-sviluppo-delle-pmi-e-valorizzare-la-filiera",
+      "livello": "Nazionale",
+      "modalita": "Domanda online sul sito Invitalia dalle 12:00 del 28/01/2027 alle 12:00 del 01/04/2027. Procedura valutativa a graduatoria (non conta l'ordine di arrivo). Termini fissati con decreto direttoriale MIMIT del 15/12/2026.",
+      "note": "Misura con soglia minima alta (1 milione): adatta a calzaturifici, maglifici e aziende tessili strutturate del Salento e del Barese, oppure a reti di piccole imprese con progetto congiunto. Contano solidità economico-finanziaria, responsabilità sociale e tracciabilità della filiera: preparare per tempo bilanci, piano finanziario e documentazione di filiera. Le fonti di stampa non sono coerenti su percentuali e riserva Sud: leggere il decreto prima di fare preventivi al cliente.",
+      "regime": "GBER / De minimis (per la maggiorazione del contributo)",
+      "req": {
+        "dim": [
+          "micro",
+          "piccola",
+          "media"
+        ],
+        "finalita": [
+          "beni",
+          "innovazione",
+          "formazione"
+        ],
+        "max": 20000000,
+        "min": 1000000,
+        "settori": [
+          "moda"
+        ],
+        "stima": {
+          "fin": 0.2,
+          "fin_label": "Finanziamento agevolato",
+          "fp": 0.2,
+          "nota": "Contributo 20% piccole / 10% medie (fino al 50% in de minimis) più finanziamento 20%, tetto complessivo 75%: dati di stampa da verificare."
+        },
+        "terr": [
+          "BA",
+          "BT",
+          "BR",
+          "FG",
+          "LE",
+          "TA",
+          "SUD",
+          "NORD"
+        ]
+      },
+      "scadenza": "2027-04-01",
+      "sospeso": false,
+      "spese": "Programmi di sviluppo da 1 a 20 milioni di euro: investimenti produttivi, innovazione di processo e organizzativa (fino al 40% del programma) e formazione del personale (fino al 20%). Nei progetti congiunti almeno 200.000 euro per impresa e 1 milione in totale.",
+      "territorio": "Italia",
+      "tipo": "Misto",
+      "titolo": "Sostegno alle PMI della filiera della moda"
     },
     {
       "id": "resto-al-sud-2",
