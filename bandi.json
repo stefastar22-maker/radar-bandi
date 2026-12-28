@@ -1,20 +1,20 @@
 {
-  "verificato": "2026-12-21",
+  "verificato": "2026-12-28",
   "bandi": [
     {
       "id": "accordi-innovazione-automotive",
       "agevolazione": "Contributo alla spesa fino al 50% o 25% dei costi secondo la tipologia, più finanziamento agevolato facoltativo.",
       "apertura": "2026-11-25",
       "beneficiari": "Imprese della filiera automotive con progetti di ricerca e sviluppo da 5 a 40 milioni di euro, anche in partenariato.",
-      "dotazione": "631,02 milioni di euro (DPCM 10/06/2026), di cui il 40% (circa 252 milioni) riservato al Mezzogiorno. Secondo fonti di stampa, dal 26/11/2026 le risorse per i progetti fuori dal Mezzogiorno sono esaurite.",
+      "dotazione": "631,02 milioni di euro (DPCM 10/06/2026), di cui il 40% (circa 252 milioni) riservato al Mezzogiorno. Risorse esaurite sia per il Centro-Nord sia per il Mezzogiorno.",
       "ente": "MIMIT",
       "es_agevolazione": "Sulla quota di progetto della PMI barese, pari a 3 milioni di euro: contributo fino al 50% sulla parte di ricerca industriale e fino al 25% sullo sviluppo sperimentale, più l'eventuale finanziamento agevolato sulla parte restante.",
       "es_beneficiari": "Un'impresa barese di componenti elettronici che, insieme a un costruttore del Nord e a un'università, presenta un progetto di ricerca da 12 milioni di euro sui sistemi di ricarica può partecipare. Non può partecipare da sola con un progetto da 1 milione, sotto la soglia minima di 5 milioni.",
       "es_spese": "Ammessi: stipendi di ingegneri e tecnici dedicati al progetto, quota di ammortamento delle attrezzature di laboratorio, consulenze di ricerca, materiali per i prototipi. Non ammesse: spese commerciali e di promozione del prodotto finito.",
-      "link": "https://www.mimit.gov.it/it/incentivi",
+      "link": "https://www.mimit.gov.it/it/normativa/decreti-direttoriali/decreto-direttoriale-23-dicembre-2026-accordi-per-linnovazione-filiera-automotive-chiusura-sportello",
       "livello": "Nazionale",
-      "modalita": "Precompilazione dall'11/11/2026, invio dalle 10:00 del 25/11/2026.",
-      "note": "Adatto solo a progetti strutturati o a PMI in partenariato con imprese più grandi. Sportello valutativo in ordine cronologico fino a esaurimento. Secondo fonti di stampa dal 26/11/2026 si accettano solo progetti realizzati nel Mezzogiorno: per le imprese pugliesi lo sportello resta utilizzabile, ma conviene presentare al più presto e verificare sulla pagina MIMIT la disponibilità residua.",
+      "modalita": "Sportello aperto il 25/11/2026. Domande sospese dal 26/11/2026 per i progetti fuori dal Mezzogiorno e dalle 10:00 del 24/12/2026 anche per quelli nel Mezzogiorno (decreto direttoriale MIMIT del 23/12/2026).",
+      "note": "Non più presentabile: con il decreto del 23/12/2026 lo stop riguarda anche i progetti in Puglia. Per chi ha già inviato, verificare se la domanda è coperta dai fondi. Tenere pronto il progetto in caso di nuove risorse e valutare i mini contratti di sviluppo automotive, per i quali non risultano avvisi di chiusura.",
       "regime": "GBER",
       "req": {
         "dim": [
@@ -47,7 +47,7 @@
         ]
       },
       "scadenza": null,
-      "sospeso": false,
+      "sospeso": true,
       "spese": "Personale, strumenti, servizi di consulenza e costi di ricerca industriale e sviluppo sperimentale.",
       "territorio": "Italia",
       "tipo": "Misto",
@@ -105,6 +105,52 @@
       "territorio": "Italia",
       "tipo": "Fondo perduto",
       "titolo": "Brevetti+ 2026"
+    },
+    {
+      "id": "brindisi-aree-crisi-2026",
+      "agevolazione": "Contributo in conto impianti, eventuale contributo diretto alla spesa e finanziamento agevolato, fino al 75% delle spese ammissibili. Secondo una fonte il finanziamento non può essere sotto il 20% degli investimenti; durata massima 10 anni.",
+      "apertura": "2027-01-19",
+      "beneficiari": "Società di capitali già costituite, cooperative, società consortili e reti da 3 a 6 imprese che investono nell'area di crisi.",
+      "dotazione": "Circa 16,45 milioni di euro: 7,75 milioni per il comune di Brindisi e 8,71 milioni per gli altri comuni della provincia",
+      "ente": "MIMIT – gestione Invitalia",
+      "es_agevolazione": "Programma da 1.200.000 euro: aiuti complessivi fino al 75%, cioè 900.000 euro, di cui almeno 240.000 euro (20%) come finanziamento da restituire. La quota effettiva a fondo perduto dipende dai limiti europei per dimensione d'impresa e va calcolata sulla circolare.",
+      "es_beneficiari": "Una SRL di Brindisi che produce componenti in plastica, attiva da 10 anni, vuole ampliare lo stabilimento e assumere: può partecipare. È esclusa una ditta individuale, perché servono società di capitali, cooperative, consortili o reti.",
+      "es_spese": "Ammessi: nuova linea di stampaggio, impianti e attrezzature nuove per lo stabilimento. Non ammesse: spese già coperte da un altro aiuto pubblico e un programma singolo da 600.000 euro, sotto la soglia di 1 milione.",
+      "link": "https://www.mimit.gov.it/it/incentivi/brindisi-aree-di-crisi-industriale-2026",
+      "livello": "Nazionale",
+      "modalita": "Domanda sulla piattaforma Invitalia dalle 12:00 del 19/01/2027 alle 12:00 del 20/04/2027. Procedura a graduatoria, non conta l'ordine di arrivo. Circolare MIMIT n. 3546 del 7/12/2026.",
+      "note": "È richiesto un programma occupazionale, da completare entro 12 mesi dalla fine dell'investimento. Non cumulabile con altri aiuti sulle stesse spese: confrontare prima con il credito ZES. Non confondere con lo sportello precedente, chiuso il 29/01/2026. Controllare l'elenco dei comuni ammessi nella circolare.",
+      "regime": "GBER",
+      "req": {
+        "dim": [
+          "micro",
+          "piccola",
+          "media",
+          "grande?"
+        ],
+        "finalita": [
+          "beni",
+          "immobili?",
+          "assunzioni?"
+        ],
+        "forme": [
+          "capitali",
+          "coop"
+        ],
+        "min": 1000000,
+        "stima": {
+          "nota": "Aiuti complessivi fino al 75% delle spese, tra fondo perduto e finanziamento agevolato."
+        },
+        "terr": [
+          "BR"
+        ]
+      },
+      "scadenza": "2027-04-20",
+      "sospeso": false,
+      "spese": "Programmi di investimento da almeno 1 milione di euro (400.000 euro per il singolo programma nelle reti d'impresa): macchinari, impianti, attrezzature ed eventuali opere. Elenco completo nella circolare.",
+      "territorio": "Comune di Brindisi e altri comuni della provincia indicati nella circolare",
+      "tipo": "Misto",
+      "titolo": "Area di crisi industriale di Brindisi – Legge 181/89"
     },
     {
       "id": "cciaa-bari-competenze",
@@ -319,11 +365,11 @@
       "es_agevolazione": "L'impresa assume due giovani: riceve 2 x 5.000 = 10.000 euro. Il cuoco rientrato da fuori territorio può chiedere 7.000 euro come Incentivo Torna; un lavoratore residente disoccupato 5.000 euro come Incentivo Resta.",
       "es_beneficiari": "Una SNC di ristorazione di Polignano a Mare che assume con contratto di 12 mesi un cuoco di 29 anni rientrato da Milano può partecipare. È esclusa un'assunzione a termine di 6 mesi, o di un lavoratore di 42 anni.",
       "es_spese": "Conta l'assunzione: contratto subordinato o apprendistato di almeno 12 mesi continuativi. Non valgono stage, collaborazioni occasionali o contratti più brevi di 12 mesi.",
-      "link": "https://www.ba.camcom.it/bari/bandi-per-sostegno-alle-imprese?v=elenco",
+      "link": "https://www.ba.camcom.it/info/bando-resta-torna-cresci",
       "livello": "Camera di commercio",
-      "modalita": "Domanda su ReStart di Infocamere, direttamente o tramite intermediario delegato. Assunzioni da completare entro il 30/09/2027.",
-      "note": "Bando presentato il 10/11/2026; le fonti giornalistiche non concordano sull'apertura (17/11 oppure 15/12/2026): controllare il testo ufficiale sul sito camerale. Utile per i clienti che cercano personale giovane o vogliono far rientrare figure dal Nord.",
-      "regime": "Non indicato nelle fonti consultate",
+      "modalita": "Domanda su ReStart di Infocamere, direttamente o tramite intermediario delegato, dalle 10:00 del 15/12/2026 alle 13:00 del 30/06/2027 salvo esaurimento dei fondi. Assunzioni da completare entro il 30/09/2027.",
+      "note": "Sportello aperto: il sito camerale conferma le date dal 15/12/2026 al 30/06/2027. Fondi limitati a 1 milione, quindi non aspettare la scadenza. Prevista una premialità per il rating di legalità. Utile per i clienti che cercano personale giovane o vogliono far rientrare figure da fuori.",
+      "regime": "De minimis",
       "req": {
         "dim": [
           "micro",
@@ -394,20 +440,62 @@
       "titolo": "Voucher Turismo 2026"
     },
     {
+      "id": "cciaa-brta-internaz-2026",
+      "agevolazione": "Voucher a fondo perduto fino al 70% delle spese ammissibili, massimo 7.000 euro, con investimento minimo di 3.000 euro al netto dell'IVA. Una fonte indica 250 euro in più per rating di legalità o certificazione della parità di genere.",
+      "apertura": "2026-12-17",
+      "beneficiari": "Micro, piccole e medie imprese con sede legale o unità locale nelle province di Brindisi o Taranto, iscritte al Registro imprese e attive da almeno sei mesi alla pubblicazione del bando (15/12/2026). Escluse quelle già beneficiarie del bando 2025.",
+      "dotazione": "160.000 euro",
+      "ente": "Camera di Commercio di Brindisi-Taranto",
+      "es_agevolazione": "Spese per 8.000 euro: il 70% è 5.600 euro. Con 12.000 euro di spese il 70% sarebbe 8.400 euro, ma il voucher si ferma a 7.000 euro; con 2.500 euro non si raggiunge il minimo di 3.000 euro.",
+      "es_beneficiari": "Una cantina SRL di Manduria, attiva da 9 anni, che nel 2026 ha esposto a una fiera in Germania può partecipare. È esclusa un'impresa di Lecce senza unità locali a Brindisi o Taranto, oppure una che ha già avuto il voucher 2025.",
+      "es_spese": "Ammessi: stand affittato direttamente per una fiera del 2026, traduzione del catalogo, certificazione richiesta dal mercato estero. Non ammessi: spese fatturate da agenti, distributori o importatori e partecipazioni indirette alle fiere.",
+      "link": "https://www.brta.camcom.it/notizie/bando-internazionalizzazione-anno-2026",
+      "livello": "Camera di commercio",
+      "modalita": "Domanda online con firma digitale su ReStart di InfoCamere, dalle 14:00 del 17/12/2026 alle 23:59 del 1/02/2027. Valutazione in ordine di arrivo, con chiusura anticipata se finiscono i fondi.",
+      "note": "Fondi limitati: con il voucher massimo bastano circa 23 domande per esaurirli, quindi inviare subito. Per le fiere valgono le spese dal 1/01 al 31/12/2026; per le altre voci dal 17/12/2026 fino al 90° giorno dopo la concessione. Una fonte segnala dubbi sul calendario fieristico 2027: chiedere conferma alla Camera. Escluso chi ha forniture in corso con l'ente camerale.",
+      "regime": "Non indicato nelle fonti consultate",
+      "req": {
+        "dim": [
+          "micro",
+          "piccola",
+          "media"
+        ],
+        "finalita": [
+          "export",
+          "pi?"
+        ],
+        "min": 3000,
+        "stima": {
+          "fp": 0.7,
+          "fp_max": 7000
+        },
+        "terr": [
+          "BR",
+          "TA"
+        ]
+      },
+      "scadenza": "2027-02-01",
+      "sospeso": false,
+      "spese": "Partecipazione a fiere come espositore diretto o in collettive, ricerca di clienti esteri, missioni, interpreti e traduzioni, certificazioni di prodotto per l'export, marchi all'estero, adeguamento di etichette e confezioni.",
+      "territorio": "Province di Brindisi e Taranto",
+      "tipo": "Voucher",
+      "titolo": "Bando Internazionalizzazione 2026 – Brindisi-Taranto"
+    },
+    {
       "id": "cciaa-foggia-accesso-finanza",
       "agevolazione": "Contributo a fondo perduto del 70% delle spese per consulenze specialistiche, fino a 3.000 euro, con spesa minima di 1.500 euro. Premialità di 250 euro per imprese femminili, con rating di legalità o certificazione di parità di genere.",
       "apertura": "2026-11-24",
       "beneficiari": "Micro, piccole e medie imprese di tutti i settori con sede legale o unità locale in provincia di Foggia, attive, in regola con Registro imprese, contributi e diritto annuale.",
-      "dotazione": "Non indicato nelle fonti consultate",
+      "dotazione": "49.681,22 euro",
       "ente": "Camera di Commercio di Foggia",
       "es_agevolazione": "Consulenza da 4.000 euro per business plan e pratica di garanzia: il 70% sarebbe 2.800 euro, sotto il tetto di 3.000 euro; con la premialità per impresa femminile si arriva a 3.050 euro. Con una consulenza da 5.000 euro il 70% sarebbe 3.500 euro, ma il contributo si ferma a 3.000 euro (3.250 con premialità).",
       "es_beneficiari": "Una SRL agricola di Cerignola che vuole farsi assistere nel preparare il rating bancario e una domanda di garanzia per un mutuo può partecipare. È esclusa un'impresa con sede e unità locali solo a Bari.",
       "es_spese": "Ammessi: consulenza di un professionista esterno per analisi finanziaria, business plan per la banca, pratica di garanzia o di accesso a strumenti agevolati. Non ammessi (da verificare sul bando): costi del personale interno e spese per la normale tenuta della contabilità.",
-      "link": "https://www.fg.camcom.it/contributi-alle-imprese-2026",
+      "link": "https://www.fg.camcom.it/bandi-contributi/bando-strumenti-e-servizi-laccesso-alla-finanza-anno-2026",
       "livello": "Camera di commercio",
       "modalita": "Domande su ReStart dalle 11:00 del 24/11/2026 alle 16:00 del 29/12/2026, in ordine cronologico di arrivo fino a esaurimento dei fondi.",
-      "note": "Percentuale del 70% e scadenza del 29/12 riportate da più portali specializzati che rimandano alla pagina camerale 'Contributi alle imprese 2026': ricontrollare sul bando prima dell'invio. Sportello in ordine di arrivo: non aspettare la scadenza.",
-      "regime": "Non indicato nelle fonti consultate",
+      "note": "Scadenza molto vicina: la pagina del bando indica le 16:00 del 29/12/2026. L'elenco generale dei bandi sul sito camerale riporta invece il 30/01/2027, ma non risulta un atto di proroga: considerare valido il 29/12 e chiedere conferma alla Camera. Sportello in ordine di arrivo con fondi molto ridotti. Rendicontazione entro 18 mesi dalla concessione.",
+      "regime": "De minimis",
       "req": {
         "dim": [
           "micro",
@@ -445,10 +533,10 @@
       "es_agevolazione": "Spesa di 4.000 euro per videosorveglianza e allarme: il 50% è 2.000 euro, sotto il tetto di 3.000 euro, quindi il voucher è 2.000 euro. Con una spesa di 8.000 euro il 50% sarebbe 4.000 euro, ma il voucher si ferma a 3.000 euro; con 1.200 euro di spesa non si raggiunge il minimo di 1.500 euro.",
       "es_beneficiari": "Una tabaccheria di Galatina gestita da una ditta individuale, che a settembre 2026 ha installato telecamere e un allarme collegato, può partecipare. È esclusa una farmacia con sede a Brindisi, perché fuori dalla provincia di Lecce.",
       "es_spese": "Ammessi (da verificare sul testo del bando): telecamere, centralina d'allarme, sensori antintrusione e relativa installazione. Non ammessi: spese pagate prima del 1° gennaio 2024 o dopo il 30 novembre 2026 e pagamenti in contanti non tracciabili.",
-      "link": "https://www.le.camcom.it/promozione-e-sviluppo-del-territorio/bandi-e-contributi",
+      "link": "https://www.le.camcom.it/notizie/prorogati-i-termini-del-bando-sicurezza-c%C3%A8-tempo-fino-al-30-novembre-linstallazione-di-sistemi-di-videosorveglianza",
       "livello": "Camera di commercio",
       "modalita": "Domanda telematica sulla piattaforma ReStart di Infocamere, entro il 30/11/2026 (termine prorogato, in origine 31/07/2026).",
-      "note": "Il bando era stato tolto dall'elenco come scaduto al 31/07/2026: la Camera ha poi prorogato i termini al 30/11/2026. Restano due settimane: verificare subito sul sito camerale l'atto di proroga e la disponibilità residua dei fondi, e raccogliere fatture e quietanze già pagate.",
+      "note": "Chiuso il 30/11/2026 dopo più proroghe; al 28/12/2026 non ne risultano altre. Poiché i termini sono già stati riaperti in passato, controllare ogni tanto le notizie sul sito camerale e conservare fatture e quietanze.",
       "regime": "De minimis",
       "req": {
         "dim": [
@@ -477,18 +565,18 @@
     },
     {
       "id": "cciaa-lecce-transizione",
-      "agevolazione": "Contributo a fondo perduto fino al 70% delle spese.",
+      "agevolazione": "Voucher a fondo perduto del 70% delle spese, fino a 7.500 euro, con investimento minimo di 3.000 euro.",
       "apertura": null,
       "beneficiari": "Imprese della provincia di Lecce.",
-      "dotazione": "Non indicata nelle fonti consultate",
+      "dotazione": "350.000 euro",
       "ente": "Camera di Commercio di Lecce",
-      "es_agevolazione": "Spesa di 10.000 euro: contributo fino al 70%, cioè fino a 7.000 euro, entro il massimale previsto dal bando.",
+      "es_agevolazione": "Spesa di 10.000 euro: il 70% è 7.000 euro, sotto il tetto di 7.500 euro. Con 15.000 euro di spesa il 70% sarebbe 10.500 euro, ma il voucher si ferma a 7.500 euro.",
       "es_beneficiari": "Un panificio di Maglie che voleva installare un impianto fotovoltaico avrebbe potuto partecipare entro il 30/09/2026. Ora l'intervento va proposto per la prossima edizione del bando.",
       "es_spese": "Ammessi: impianto fotovoltaico, sostituzione dei forni con modelli più efficienti, diagnosi energetica, consulenza per aderire a una comunità energetica. Non ammesse: manutenzioni ordinarie.",
       "link": "https://www.le.camcom.it/promozione-e-sviluppo-del-territorio/bandi-e-contributi",
       "livello": "Camera di commercio",
       "modalita": "Piattaforma ReStart di Infocamere.",
-      "note": "Utile come riferimento per la prossima edizione.",
+      "note": "Chiuso: utile come riferimento per la prossima edizione. Al 28/12/2026 non risultano nuovi bandi della Camera di Lecce; un solo portale segnala come 'in arrivo' un voucher per la transizione digitale fino a 5.000 euro, senza date e senza conferme ufficiali.",
       "regime": "De minimis",
       "req": {
         "dim": [
@@ -501,8 +589,10 @@
           "consulenza",
           "formazione"
         ],
+        "min": 3000,
         "stima": {
-          "fp": 0.7
+          "fp": 0.7,
+          "fp_max": 7500
         },
         "terr": [
           "LE"
@@ -570,7 +660,7 @@
       "link": "https://www.invitalia.it/incentivi-e-strumenti/sviluppo-competenze-specialistiche-delle-pmi",
       "livello": "Nazionale",
       "modalita": "Domanda online dall'area riservata Invitalia (SPID/CIE) dalle 12:00 del 10/09/2026 alle 12:00 del 21/12/2026. Graduatoria.",
-      "note": "Adatto a clienti con personale stabile che devono aggiornare competenze digitali o green. Concordare per tempo il percorso con l'ente formativo.",
+      "note": "Secondo sportello chiuso il 21/12/2026; nessuna proroga trovata nelle fonti consultate. Chi ha inviato la domanda deve attendere la graduatoria. Per gli altri clienti pugliesi valutare i Piani Formativi Aziendali della Regione.",
       "regime": "De minimis",
       "req": {
         "dim": [
@@ -758,7 +848,7 @@
       "agevolazione": "30% a fondo perduto più 50% di finanziamento a tasso zero, su progetti fino a 2,5 milioni di euro.",
       "apertura": "2025-12-10",
       "beneficiari": "Imprese culturali e creative.",
-      "dotazione": "Circa 106,6 milioni di euro ancora disponibili (dato al 19/10/2026)",
+      "dotazione": "Circa 96,6 milioni di euro ancora disponibili su 142,4 (dato al 30/11/2026)",
       "ente": "Invitalia",
       "es_agevolazione": "Progetto da 300.000 euro: 90.000 euro a fondo perduto (30%) e 150.000 euro di finanziamento a tasso zero (50%). Il restante 20%, pari a 60.000 euro, resta a carico dell'impresa.",
       "es_beneficiari": "Una casa editrice di Lecce costituita come SRL, con codice ATECO dell'editoria, vuole lanciare una piattaforma di audiolibri: può partecipare. Non può partecipare un'impresa con un codice ATECO estraneo ai settori culturali e creativi, come un'agenzia immobiliare.",
@@ -874,7 +964,7 @@
       "link": "https://www.informazioneeditoria.gov.it",
       "livello": "Nazionale",
       "modalita": "Domanda dalle 10:00 del 24/11/2026 alle 17:00 del 22/12/2026.",
-      "note": "Spese già sostenute: basta raccogliere la documentazione contabile del 2025. Domanda su impresainungiorno.gov.it. Se le richieste superano i 10 milioni, i contributi vengono ridotti in proporzione.",
+      "note": "Chiuso il 22/12/2026; nessuna proroga trovata nelle fonti consultate. Se le richieste superano i 10 milioni i contributi vengono ridotti in proporzione: avvisare chi ha già inviato la domanda.",
       "regime": "De minimis",
       "req": {
         "dim": [
@@ -964,6 +1054,56 @@
       "territorio": "Italia",
       "tipo": "Agevolazione fiscale",
       "titolo": "Iperammortamento 2026 (Nuovo Piano Transizione 5.0)"
+    },
+    {
+      "id": "isi-inail-2026",
+      "agevolazione": "Domande NON ancora aperte. Fondo perduto del 65% delle spese al netto dell'IVA (80% per i modelli organizzativi dell'asse 1.2 e per i giovani agricoltori), da 5.000 a 130.000 euro. Eventuale intervento aggiuntivo coperto all'80% fino a 20.000 euro.",
+      "apertura": null,
+      "beneficiari": "Imprese di tutte le dimensioni iscritte alla Camera di commercio, con assi dedicati a micro e piccole imprese di settori specifici (asse 4) e ad aziende agricole (asse 5). Per gli assi 1.1, 2, 3, 4 e 5 è esclusa l'impresa già finanziata con i bandi ISI 2023, 2024 o 2025.",
+      "dotazione": "650 milioni di euro a livello nazionale; quota della Puglia non indicata nelle fonti consultate",
+      "ente": "INAIL",
+      "es_agevolazione": "Bonifica e rifacimento del tetto con 100.000 euro di spese ammesse: il 65% è 65.000 euro. Con 250.000 euro di spese il 65% sarebbe 162.500 euro, ma il contributo si ferma a 130.000 euro.",
+      "es_beneficiari": "Una SRL metalmeccanica di Casarano, attiva da 12 anni e con 18 dipendenti, che vuole togliere la copertura in amianto del capannone può partecipare. È esclusa la stessa impresa se ha già ottenuto un finanziamento con il bando ISI 2024.",
+      "es_spese": "Ammessi: rimozione, trasporto e smaltimento dell'amianto, ponteggi e cantiere, nuova copertura e spese tecniche, entro i limiti dell'avviso. Non ammessi: lavori già avviati prima della domanda e IVA.",
+      "link": "https://www.inail.it/portale/prevenzione-e-sicurezza/it/prevenzione-e-sicurezza/finanziamenti-per-la-sicurezza/incentivi-alle-imprese/bando-isi-2026.html",
+      "livello": "Nazionale",
+      "modalita": "Domanda solo online sul portale INAIL, con soglia minima di punteggio, click day ed elenchi cronologici per regione e asse. Le date saranno pubblicate dall'INAIL entro il 26/02/2027. Avviso in Gazzetta Ufficiale n. 296 del 21/12/2026.",
+      "note": "Sportello non ancora aperto: sfruttare l'attesa per scegliere l'asse, stimare il punteggio, aggiornare il documento di valutazione dei rischi e raccogliere i preventivi. Il progetto non deve essere avviato prima della chiusura della fase di domanda: avvisare il cliente di non ordinare né pagare. Verificare la quota pugliese nell'allegato regionale INAIL.",
+      "regime": "Non indicato nelle fonti consultate",
+      "req": {
+        "dim": [
+          "micro",
+          "piccola",
+          "media",
+          "grande"
+        ],
+        "finalita": [
+          "beni?",
+          "immobili?",
+          "consulenza?"
+        ],
+        "stima": {
+          "fp": 0.65,
+          "fp_max": 130000,
+          "nota": "Minimo 5.000 euro di contributo. Domande non ancora aperte."
+        },
+        "terr": [
+          "BA",
+          "BT",
+          "BR",
+          "FG",
+          "LE",
+          "TA",
+          "SUD",
+          "NORD"
+        ]
+      },
+      "scadenza": null,
+      "sospeso": false,
+      "spese": "Riduzione dei rischi per la salute (asse 1.1), modelli organizzativi e responsabilità sociale (1.2), riduzione dei rischi di infortunio (2), bonifica dall'amianto (3), progetti di micro e piccole imprese di settori specifici (4), macchine agricole più sicure (5), oltre alle spese tecniche.",
+      "territorio": "Italia (fondi ripartiti per regione, Puglia inclusa)",
+      "tipo": "Fondo perduto",
+      "titolo": "Bando ISI INAIL 2026 (domande non ancora aperte)"
     },
     {
       "id": "marchi-plus-2026",
@@ -1083,8 +1223,8 @@
       "es_spese": "Ammessi: furgone attrezzato per i cantieri, attrezzature, software gestionale e scorte di materiale legate al nuovo investimento. Non ammessi: spese non collegate al piano di investimento; per acquisto immobili e beni usati le regole non sono ancora indicate nelle fonti consultate.",
       "link": "https://pugliasviluppo.eu/it",
       "livello": "Regione Puglia",
-      "modalita": "Sportello per le imprese NON ancora aperto: prima Puglia Sviluppo seleziona banche e confidi vigilati; la data di apertura per le imprese non è ancora stata comunicata.",
-      "note": "Misura presentata il 13/11/2026: non ancora utilizzabile. Le condizioni vengono da schede di pre-informazione e vanno confermate sull'avviso definitivo. Utile già ora individuare i clienti micro con ricavi sotto 500.000 euro e un piano di investimento pronto, e contattare la propria banca o confidi per sapere se aderirà.",
+      "modalita": "Sportello per le imprese NON ancora aperto. Dal 10/12/2026 è aperta solo la selezione di banche e confidi, che possono candidarsi fino alle 12:00 del 15/02/2027. Dopo la selezione Puglia Sviluppo pubblicherà le istruzioni e la data per le imprese.",
+      "note": "Il termine del 15/02/2027 riguarda gli intermediari, non le imprese: ignorare le pagine che parlano di domande già aperte. Prima della primavera 2027 è improbabile un'apertura. Intanto individuare i clienti micro con ricavi sotto 500.000 euro e un piano di investimento pronto, e chiedere alla banca o al confidi se si candiderà.",
       "regime": "Non indicato nelle fonti consultate",
       "req": {
         "dim": [
@@ -1135,7 +1275,7 @@
       "link": "https://www.mimit.gov.it/it/incentivi",
       "livello": "Nazionale",
       "modalita": "Sportello dal 30/11/2026 sulla piattaforma indicata dal MIMIT; domande valutate in ordine cronologico fino a esaurimento delle risorse.",
-      "note": "Sportello cronologico: preparare business plan, preventivi e titoli di disponibilità dell'immobile prima del 30/11. Verificare sul decreto la ripartizione tra fondo perduto e finanziamento e i codici ATECO ammessi. Le imprese con rating di legalità o certificazione di parità di genere possono contare su una quota riservata.",
+      "note": "Sportello aperto dal 30/11/2026: al 28/12/2026 non risultano avvisi di chiusura, ma i fondi per gli Accordi per l'innovazione della stessa filiera sono già finiti, quindi conviene inviare presto. Servono business plan, preventivi e disponibilità dell'immobile. Verificare sul decreto la ripartizione tra fondo perduto e finanziamento e i codici ATECO ammessi. Quota riservata per rating di legalità o certificazione di parità di genere.",
       "regime": "Non indicato nelle fonti consultate",
       "req": {
         "dim": [
@@ -1234,7 +1374,7 @@
       "link": "https://pugliasviluppo.eu/it",
       "livello": "Regione Puglia",
       "modalita": "Sportelli sospesi dal 3/03/2026 (DGR 176/2026). Le pratiche già presentate restano in istruttoria.",
-      "note": "Non presentabile oggi. Tenere i progetti dei clienti pronti per l'eventuale riapertura.",
+      "note": "Non presentabile oggi. Secondo un portale specializzato gli avvisi sospesi non saranno riaperti e per il 2027 la Regione prevede misure-ponte con aiuti più bassi, ancora senza delibera né avviso. Sospesi anche PIA e Mini PIA Taranto (fondi JTF), dal 10/06/2026. Tenere pronti i progetti e ricalcolare i piani finanziari con percentuali prudenti.",
       "regime": "GBER",
       "req": {
         "dim": [
@@ -1381,12 +1521,12 @@
       "agevolazione": "Contributo che copre parte degli interessi su finanziamenti o leasing da 20.000 euro a 4 milioni di euro, durata massima 5 anni. Maggiorazione per investimenti 4.0 e green.",
       "apertura": null,
       "beneficiari": "PMI di tutti i settori, salvo esclusioni, che acquistano beni strumentali nuovi.",
-      "dotazione": "Circa 1,14 miliardi di euro disponibili sulla misura base (dato al 14/10/2026)",
+      "dotazione": "Circa 996,5 milioni di euro disponibili sulla misura base e 77,2 milioni su Sabatini Capitalizzazione (dato MIMIT al 15/12/2026)",
       "ente": "MIMIT",
       "es_agevolazione": "Finanziamento bancario di 200.000 euro in 5 anni per il telaio: il MIMIT riconosce un contributo pari agli interessi calcolati a un tasso convenzionale, circa 15.500 euro con il tasso ordinario e circa 20.000 euro se il telaio è un bene 4.0 interconnesso. Le aliquote vanno verificate al momento della domanda.",
       "es_beneficiari": "Una piccola impresa tessile di Putignano che vuole acquistare un nuovo telaio a controllo numerico può accedere. Non può accedere una grande impresa, né un'impresa che vuole comprare un macchinario usato.",
       "es_spese": "Ammessi: telaio nuovo, impianti e attrezzature di produzione, software per la gestione della produzione. Non ammessi: terreni e fabbricati, beni usati, autovetture.",
-      "link": "https://www.mimit.gov.it/it/incentivi",
+      "link": "https://www.mimit.gov.it/it/incentivi/agevolazioni-per-gli-investimenti-delle-pmi-in-beni-strumentali-nuova-sabatini",
       "livello": "Nazionale",
       "modalita": "Domanda tramite banca o intermediario finanziario convenzionato, sportello sempre aperto fino a esaurimento.",
       "note": "Cumulabile con l'iperammortamento: utile per finanziare lo stesso investimento.",
@@ -1490,6 +1630,53 @@
       "titolo": "ON – Oltre Nuove imprese a tasso zero"
     },
     {
+      "id": "piani-formativi-aziendali-puglia",
+      "agevolazione": "Contributo a fondo perduto sul costo del piano formativo, che può arrivare a 700.000 euro. Una fonte secondaria indica un cofinanziamento dell'impresa tra il 30% e il 50%, quindi un contributo tra il 50% e il 70%: da verificare sull'avviso.",
+      "apertura": "2025-04-03",
+      "beneficiari": "Micro, piccole, medie e grandi imprese con sede operativa in Puglia che formano i propri dipendenti.",
+      "dotazione": "25 milioni di euro (10 iniziali più 15 aggiunti ad aprile 2026)",
+      "ente": "Regione Puglia (PR FESR-FSE+ 2021-2027)",
+      "es_agevolazione": "Piano da 40.000 euro: se il contributo è del 50% si ottengono 20.000 euro, se è del 70% si arriva a 28.000 euro. Le percentuali vengono da una fonte secondaria: rifare il conto sul testo dell'avviso.",
+      "es_beneficiari": "Una SRL di Bitonto con 30 dipendenti che installa una nuova linea automatizzata e vuole formare 12 operai può partecipare. Non può farlo un'impresa con sede operativa solo in Basilicata, né un'azione formativa con 3 soli partecipanti.",
+      "es_spese": "Esempi da verificare sull'avviso: docenti e aule per un corso sull'uso della nuova linea rivolto a 12 dipendenti. Non ammessi: corsi per persone esterne all'impresa e l'acquisto dei macchinari.",
+      "link": "https://press.regione.puglia.it/-/rifinanziati-i-piani-formativi-aziendali-con-nuovi-15-milioni-di-euro.-ad-oggi-programmata-la-formazione-per-3851-lavoratori-e-lavoratrici",
+      "livello": "Regione Puglia",
+      "modalita": "Sportello fino a esaurimento dei fondi, con domanda online su sistema.puglia.it/pianiformativiaziendali2024. Il piano va concluso entro 10 mesi dall'avvio.",
+      "note": "Prima di lavorarci controllare su Sistema Puglia che lo sportello accetti ancora domande: la Regione ad aprile 2026 lo descriveva senza scadenza, alcuni portali indicano il 3/04/2027 come termine finale e il Bollettino regionale del 3/12/2026 riporta esiti di domande presentate entro il 15/06/2026. Coinvolgere presto l'ente di formazione.",
+      "regime": "Non indicato nelle fonti consultate",
+      "req": {
+        "dim": [
+          "micro",
+          "piccola",
+          "media",
+          "grande"
+        ],
+        "finalita": [
+          "formazione"
+        ],
+        "max": 700000,
+        "stima": {
+          "fp": 0.5,
+          "nota": "Stima prudente al 50%; potrebbe arrivare al 70%, da verificare sull'avviso."
+        },
+        "terr": [
+          "BA",
+          "BT",
+          "BR",
+          "FG",
+          "LE",
+          "TA"
+        ],
+        "tutti": []
+      },
+      "scadenza": null,
+      "sospeso": false,
+      "spese": "Formazione per aggiornare le competenze, riqualificare il personale dopo cambi di mansione o accompagnare nuovi investimenti. Ogni azione coinvolge da 5 a 18 dipendenti.",
+      "territorio": "Puglia",
+      "tipo": "Fondo perduto",
+      "titolo": "Piani Formativi Aziendali Puglia"
+    },
+    {
       "id": "pmi-filiera-moda-2027",
       "agevolazione": "Mix di contributo a fondo perduto e finanziamento agevolato, entro un tetto complessivo del 75% delle spese. Secondo fonti di stampa: finanziamento pari al 20% delle spese; contributo del 20% per le piccole e del 10% per le medie imprese, che può salire fino al 50% in regime de minimis. Verificare le percentuali sul decreto.",
       "apertura": "2027-01-28",
@@ -1543,6 +1730,53 @@
       "territorio": "Italia",
       "tipo": "Misto",
       "titolo": "Sostegno alle PMI della filiera della moda"
+    },
+    {
+      "id": "puglia-sounds-2027",
+      "agevolazione": "Contributi per dischi, tour in Italia e all'estero, produzioni audiovisive e fiere musicali. Percentuali e massimali per progetto non indicati nelle fonti consultate.",
+      "apertura": "2026-12-03",
+      "beneficiari": "Operatori della filiera musicale pugliese (produzione, distribuzione, concerti). I requisiti precisi di forma giuridica e sede non sono indicati nelle fonti consultate.",
+      "dotazione": "Circa 1,4 milioni di euro: Tour Export 450.000, Record 400.000, Tour Italia 300.000, Export Fiere 153.000, Producers 100.000",
+      "ente": "Regione Puglia – Puglia Culture",
+      "es_agevolazione": "Percentuali e massimali non sono noti dalle fonti consultate, quindi non si può calcolare un importo. Per dare un'idea, l'avviso Record ha in tutto 400.000 euro: leggere il testo per il tetto a progetto.",
+      "es_beneficiari": "Un'etichetta discografica SRL di Lecce, attiva da 6 anni, che pubblica un album a marzo 2027 può valutare l'avviso Record. Non è adatta un'impresa che vende strumenti musicali senza un progetto artistico, perché gli avvisi finanziano produzioni e circuitazione.",
+      "es_spese": "Esempi da verificare sull'avviso: registrazione e stampa del disco, viaggi e trasferte per i concerti all'estero. Da escludere: spese di gestione non collegate al progetto musicale.",
+      "link": "https://www.pugliaculture.it/aree-di-intervento/sistema-musica/pubblicati-i-bandi-puglia-sounds-2027-14-milioni-a-sostegno-della-musica-pugliese-per-incentivare-e-sviluppare-produzione-distribuzione-e-circuitazione-musicale-in-italia-e-allestero/",
+      "livello": "Regione Puglia",
+      "modalita": "Più scadenze. Record: 8/01/2027 e 30/04/2027. Tour Export: 12/01, 9/02 e 23/03/2027. Producers: 15/01 e 15/03/2027. Export Fiere: una data per ogni evento, dall'11/01/2027 e oltre aprile. Tour Italia: data non indicata nelle fonti consultate.",
+      "note": "La scadenza mostrata è l'ultima di Record: le prime chiudono già dall'8 gennaio 2027. Le fonti non concordano su alcune date di Tour Export: controllare i singoli avvisi su pugliasounds.it. Sono previste premialità per equilibrio di genere, artisti giovani e sostenibilità.",
+      "regime": "Non indicato nelle fonti consultate",
+      "req": {
+        "dim": [
+          "micro?",
+          "piccola?",
+          "media?",
+          "prof?"
+        ],
+        "finalita": [
+          "export?"
+        ],
+        "settori": [
+          "cult"
+        ],
+        "stima": {
+          "nota": "Importi per progetto nei testi dei singoli avvisi."
+        },
+        "terr": [
+          "BA",
+          "BT",
+          "BR",
+          "FG",
+          "LE",
+          "TA"
+        ]
+      },
+      "scadenza": "2027-04-30",
+      "sospeso": false,
+      "spese": "Costi dei progetti musicali previsti dai singoli avvisi: Record, Tour Italia, Tour Export, Producers, Export Fiere e Convention.",
+      "territorio": "Puglia",
+      "tipo": "Fondo perduto",
+      "titolo": "Puglia Sounds 2027 – cinque avvisi per la musica"
     },
     {
       "id": "resto-al-sud-2",
@@ -1613,8 +1847,8 @@
       "es_spese": "Ammessi: affitto degli stand fieristici, allestimenti, viaggi legati alle fiere, sviluppo della piattaforma e-commerce, consulenze per l'export. Non ammesse: spese per il mercato italiano.",
       "link": "https://www.simest.it",
       "livello": "Nazionale",
-      "modalita": "Portale SIMEST, finestre e linee che possono variare durante l'anno.",
-      "note": "Verificare quali linee sono aperte al momento e le maggiorazioni per le imprese del Sud.",
+      "modalita": "Portale SIMEST, linee a sportello. Per le operazioni deliberate dal 1/01/2027 le prime due tranche sono solo finanziamento e la quota a fondo perduto arriva a saldo, dopo la rendicontazione.",
+      "note": "Le condizioni più favorevoli legate al caro energia valgono per le domande fino al 31/12/2026. Dal 2027, secondo una guida di settore, la quota a fondo perduto ordinaria torna fino al 10% e 100.000 euro: verificare la percentuale sulle circolari aggiornate al 26/11/2026 prima di fare preventivi. Avvisare il cliente che il fondo perduto non sarà più incassato in anticipo.",
       "regime": "De minimis / Temporary framework secondo la linea",
       "req": {
         "dim": [
@@ -1651,52 +1885,6 @@
       "territorio": "Italia",
       "tipo": "Misto",
       "titolo": "SIMEST – Fondo 394/81 internazionalizzazione"
-    },
-    {
-      "id": "smart-start-partenariato-germania",
-      "agevolazione": "Secondo le fonti di stampa, agevolazioni fino al 40% al Sud e al 30% nel resto d'Italia, con finanziamento a tasso zero; alcune fonti riportano coperture fino al 90% delle spese. Percentuali e massimali da verificare sulla circolare MIMIT del 25/11/2026.",
-      "apertura": "2026-12-15",
-      "beneficiari": "Startup innovative italiane che realizzano un progetto in partenariato con un'impresa tedesca, nell'ambito della dichiarazione d'intenti Italia-Germania del 23/01/2026. Il partner tedesco si finanzia a parte con il programma nazionale tedesco ZIM.",
-      "dotazione": "Non indicato nelle fonti consultate",
-      "ente": "MIMIT – Invitalia",
-      "es_agevolazione": "Se la circolare confermasse il 40% per il Sud, su un progetto di 300.000 euro della startup barese l'agevolazione sarebbe di 120.000 euro (300.000 × 40%). Le percentuali non sono confermate da fonti ufficiali: rifare il calcolo sul testo della circolare.",
-      "es_beneficiari": "Una startup innovativa SRL di Bari, iscritta alla sezione speciale da un anno, che sviluppa sensori per l'agricoltura di precisione insieme a una PMI tedesca può partecipare. Non può partecipare la stessa startup se lavora da sola o con un partner francese, perché questa linea richiede un partner tedesco.",
-      "es_spese": "Probabilmente ammessi, come nella misura base: attrezzature e software per il prototipo, personale dedicato al progetto, consulenze tecniche. Da escludere salvo diversa indicazione: spese sostenute dal partner tedesco e costi non legati al progetto comune.",
-      "link": "https://www.invitalia.it/per-le-imprese/incentivi-e-strumenti",
-      "livello": "Nazionale",
-      "modalita": "Domanda online sulla piattaforma Invitalia dal 15/12/2026.",
-      "note": "Serve un accordo di partenariato già definito con un'impresa tedesca che presenti domanda allo ZIM. Le fonti non concordano sulle percentuali: leggere la circolare del 25/11/2026 prima di fare preventivi al cliente. Per i progetti ordinari senza partner estero resta la scheda Smart&Start Italia.",
-      "regime": "Non indicato nelle fonti consultate",
-      "req": {
-        "dim": [
-          "micro",
-          "piccola"
-        ],
-        "finalita": [
-          "ricerca",
-          "digitale",
-          "beni"
-        ],
-        "terr": [
-          "BA",
-          "BT",
-          "BR",
-          "FG",
-          "LE",
-          "TA",
-          "SUD",
-          "NORD"
-        ],
-        "tutti": [
-          "startup"
-        ]
-      },
-      "scadenza": null,
-      "sospeso": false,
-      "spese": "Spese della startup italiana per la propria parte del progetto comune. Dettaglio non indicato nelle fonti consultate: verificare sulla circolare.",
-      "territorio": "Italia (condizioni migliori al Sud)",
-      "tipo": "Misto",
-      "titolo": "Smart&Start Italia – progetti con imprese tedesche"
     },
     {
       "id": "smart-start",
@@ -1759,11 +1947,57 @@
       "titolo": "Smart&Start Italia"
     },
     {
+      "id": "smart-start-partenariato-germania",
+      "agevolazione": "Finanziamento agevolato a tasso zero con un contributo pari al 40% del finanziamento nelle otto regioni del Mezzogiorno e al 30% nel resto d'Italia. Le percentuali si applicano al finanziamento, non al costo totale del progetto. Quota di spese coperta e massimali da verificare sulla circolare.",
+      "apertura": "2026-12-15",
+      "beneficiari": "Startup innovative italiane che realizzano un progetto in partenariato con un'impresa tedesca, nell'ambito della dichiarazione d'intenti Italia-Germania del 23/01/2026. Il partner tedesco si finanzia a parte con il programma nazionale tedesco ZIM.",
+      "dotazione": "Non indicato nelle fonti consultate",
+      "ente": "MIMIT – Invitalia",
+      "es_agevolazione": "Esempio ipotetico: progetto da 300.000 euro con finanziamento dell'80%, come nella misura base, cioè 240.000 euro. Per una startup barese il contributo sarebbe il 40% del finanziamento, 96.000 euro, e resterebbero da restituire 144.000 euro. La copertura dell'80% va confermata sulla circolare.",
+      "es_beneficiari": "Una startup innovativa SRL di Bari, iscritta alla sezione speciale da un anno, che sviluppa sensori per l'agricoltura di precisione insieme a una PMI tedesca può partecipare. Non può partecipare la stessa startup se lavora da sola o con un partner francese, perché questa linea richiede un partner tedesco.",
+      "es_spese": "Probabilmente ammessi, come nella misura base: attrezzature e software per il prototipo, personale dedicato al progetto, consulenze tecniche. Da escludere salvo diversa indicazione: spese sostenute dal partner tedesco e costi non legati al progetto comune.",
+      "link": "https://www.mimit.gov.it/it/normativa/circolari-note-direttive-e-atti-di-indirizzo/circolare-25-novembre-2026-smart-start-italia-partenariati-italo-tedeschi",
+      "livello": "Nazionale",
+      "modalita": "Domanda online sulla piattaforma Invitalia dal 15/12/2026.",
+      "note": "Serve un accordo di partenariato già definito con un'impresa tedesca che presenti domanda allo ZIM. Attenzione al calcolo: il 40% si riferisce al finanziamento e non alle spese. Leggere la circolare MIMIT n. 86781 del 25/11/2026 prima di fare preventivi. Per i progetti senza partner tedesco resta la scheda Smart&Start Italia.",
+      "regime": "Non indicato nelle fonti consultate",
+      "req": {
+        "dim": [
+          "micro",
+          "piccola"
+        ],
+        "finalita": [
+          "ricerca",
+          "digitale",
+          "beni"
+        ],
+        "terr": [
+          "BA",
+          "BT",
+          "BR",
+          "FG",
+          "LE",
+          "TA",
+          "SUD",
+          "NORD"
+        ],
+        "tutti": [
+          "startup"
+        ]
+      },
+      "scadenza": null,
+      "sospeso": false,
+      "spese": "Spese della startup italiana per la propria parte del progetto comune. Dettaglio non indicato nelle fonti consultate: verificare sulla circolare.",
+      "territorio": "Italia (condizioni migliori al Sud)",
+      "tipo": "Misto",
+      "titolo": "Smart&Start Italia – progetti con imprese tedesche"
+    },
+    {
       "id": "taranto-jtf-finanziamento",
       "agevolazione": "Finanziamenti da 10.000 a 200.000 euro: 75% prestito a tasso zero e 25% sovvenzione condizionata al raggiungimento degli obiettivi.",
       "apertura": "2026-10-22",
       "beneficiari": "Micro e piccole imprese della provincia di Taranto.",
-      "dotazione": "60 milioni di euro",
+      "dotazione": "60 milioni di euro, esauriti con 722 domande",
       "ente": "Regione Puglia – Puglia Sviluppo",
       "es_agevolazione": "Finanziamento di 100.000 euro: 75.000 euro di prestito a tasso zero e 25.000 euro di sovvenzione condizionata, che diventa a fondo perduto solo se l'impresa raggiunge gli obiettivi previsti.",
       "es_beneficiari": "Un bar di Grottaglie, microimpresa, che vuole rinnovare arredi e attrezzature può partecipare. Non può partecipare un'impresa con sede operativa in provincia di Brindisi o di Lecce.",
@@ -1771,7 +2005,7 @@
       "link": "https://pugliasviluppo.eu/it",
       "livello": "Regione Puglia",
       "modalita": "Sportello a ordine cronologico senza scadenza fissa. Ricezione di nuove domande sospesa (determina Puglia Sviluppo n. 58 del 3/12/2026 su indirizzo della DGR 1780/2026), con ultimo termine prorogato alle ore 24 del 9/12/2026.",
-      "note": "Sportello sospeso in attesa di nuove risorse: la Regione sta valutando un rifinanziamento con altri fondi JTF. Tenere pronti preventivi e business plan dei clienti di Taranto per una eventuale riapertura. Il 25% diventa a fondo perduto solo se si raggiungono gli obiettivi: spiegarlo bene al cliente.",
+      "note": "Fondi esauriti e nuove domande sospese. La Regione ha chiesto altre risorse JTF, ma secondo la stampa non ha ancora avuto risposta e non c'è una data di riapertura. Tenere pronti preventivi e business plan dei clienti di Taranto. Il 25% diventa a fondo perduto solo se si raggiungono gli obiettivi: spiegarlo bene al cliente.",
       "regime": "De minimis / GBER",
       "req": {
         "dim": [
@@ -1800,6 +2034,61 @@
       "territorio": "Provincia di Taranto",
       "tipo": "Misto",
       "titolo": "Finanziamento Taranto JTF"
+    },
+    {
+      "id": "tecnonidi-jtf-taranto",
+      "agevolazione": "Copertura del 100% degli investimenti ammissibili: 40% a fondo perduto, 40% prestito da restituire, 20% sovvenzione soggetta a condizioni. Spese di funzionamento coperte a fondo perduto dall'80% al 90%.",
+      "apertura": "2026-01-29",
+      "beneficiari": "Piccole imprese che avviano o sviluppano piani di investimento a contenuto tecnologico, con sede operativa in provincia di Taranto. Fonti secondarie indicano società di capitali iscritte da meno di 5 anni.",
+      "dotazione": "20 milioni di euro (12 milioni in strumenti finanziari e 8 milioni in sovvenzioni)",
+      "ente": "Regione Puglia – Puglia Sviluppo",
+      "es_agevolazione": "Investimenti da 100.000 euro: 40.000 euro a fondo perduto, 40.000 euro di prestito e 20.000 euro di sovvenzione condizionata. Con 50.000 euro di spese di funzionamento, all'80% si ottengono 40.000 euro e al 90% 45.000 euro.",
+      "es_beneficiari": "Una startup innovativa SRL di Taranto, costituita da 2 anni, che sviluppa sensori per il monitoraggio ambientale può partecipare. È esclusa la stessa impresa se la sede operativa è a Lecce: deve guardare al TecnoNidi regionale.",
+      "es_spese": "Ammessi: strumenti di laboratorio e attrezzature nuove, costi di funzionamento del progetto. Non ammessi: beni usati e spese sostenute prima dell'istanza definitiva.",
+      "link": "https://www.regione.puglia.it/en/web/ricerca-e-relazioni-internazionali/-/avviso-pubblico-tecnonidi-just-transition-fund-taranto-pn-jtf-italia-2021-2027",
+      "livello": "Regione Puglia",
+      "modalita": "Sportello senza scadenza fino a esaurimento. Domanda preliminare online su moduli.regione.puglia.it con SPID, CIE o CNS, poi istanza definitiva.",
+      "note": "Altri avvisi JTF per Taranto (PIA, Mini PIA, Finanziamento Taranto) sono sospesi: prima di partire chiedere a Puglia Sviluppo se questo sportello ha ancora fondi, perché le fonti non lo confermano a fine dicembre. I massimali riportati dai portali non coincidono. Contano solo le spese successive all'istanza definitiva, non alla domanda preliminare.",
+      "regime": "Non indicato nelle fonti consultate",
+      "req": {
+        "dim": [
+          "micro",
+          "piccola"
+        ],
+        "finalita": [
+          "ricerca",
+          "beni",
+          "digitale",
+          "avvio?",
+          "liquidita?"
+        ],
+        "forme": [
+          "capitali",
+          "coop?"
+        ],
+        "max_anni": 5,
+        "nuove": "?",
+        "stima": {
+          "fin": 0.4,
+          "fin_label": "Prestito da restituire",
+          "fp": 0.4,
+          "nota": "Più un 20% di sovvenzione condizionata. Massimali da verificare nell'avviso."
+        },
+        "terr": [
+          "TA"
+        ],
+        "uno": [
+          "startup",
+          "brevetto"
+        ],
+        "uno_verifica": true
+      },
+      "scadenza": null,
+      "sospeso": false,
+      "spese": "Beni nuovi di fabbrica per la sede operativa e spese di funzionamento legate al progetto tecnologico. Elenco e massimali da verificare nell'avviso.",
+      "territorio": "Provincia di Taranto",
+      "tipo": "Misto",
+      "titolo": "TecnoNidi JTF Taranto"
     },
     {
       "id": "tecnonidi-puglia",
@@ -1877,7 +2166,7 @@
       "link": "https://www.regione.puglia.it/web/trasformazione-digitale/-/avviso-pubblico-trasformazioni-per-taranto-interventi-di-supporto-ai-processi-di-innovazione-e-diversificazione-del-tessuto-economico-produttivo-",
       "livello": "Regione Puglia",
       "modalita": "Domanda online sul portale sistema.puglia.it, sezione TrasformazioniPerTaranto, a sportello fino a esaurimento fondi. Avviso approvato con D.D. n. 324 del 25/09/2025 (BURP n. 79 del 02/10/2025).",
-      "note": "Le fonti non concordano sulla scadenza: più schede indicano le ore 14:00 del 31/12/2026, mentre la scheda della Camera di commercio Brindisi-Taranto riporta il 31/10/2026. Prima di preparare la pratica verificare su sistema.puglia.it che lo sportello sia ancora aperto e che ci siano fondi. Diverso dall'avviso Trasformazioni regionale, che risulta sospeso dal 2025.",
+      "note": "Ultimi giorni: la pagina della Regione indica come termine le ore 14:00 del 31/12/2026, salvo esaurimento dei fondi, e non risultano proroghe. Verificare subito su sistema.puglia.it che lo sportello sia aperto. Diverso dall'avviso Trasformazioni regionale, che risulta sospeso dal 2025.",
       "regime": "Non indicato nelle fonti consultate",
       "req": {
         "dim": [
@@ -1911,15 +2200,15 @@
       "agevolazione": "Assistenza tecnica fino a 2.459,01 euro e copertura dei costi di audit da 1.800 a 12.000 euro.",
       "apertura": "2026-09-21",
       "beneficiari": "Imprese che intendono ottenere la certificazione di conciliazione vita-lavoro.",
-      "dotazione": "Non indicata nelle fonti consultate",
+      "dotazione": "7,5 milioni di euro",
       "ente": "Unioncamere",
       "es_agevolazione": "L'impresa riceve assistenza tecnica per circa 2.459 euro per preparare il percorso e la copertura dei costi dell'audit di certificazione, che secondo la dimensione dell'impresa va da 1.800 a 12.000 euro.",
       "es_beneficiari": "Un'impresa di servizi di Lecce con 25 dipendenti, che vuole introdurre orari flessibili e lavoro agile e farli certificare, può partecipare. Non può partecipare un'impresa che ha già esaurito la capienza de minimis.",
       "es_spese": "Coperti: consulenza per mappare le misure di conciliazione già presenti e quelle da introdurre, audit dell'ente certificatore. Non coperti: i costi per attuare le misure, come i nuovi portatili per il lavoro agile.",
       "link": "https://www.unioncamere.gov.it",
       "livello": "Nazionale",
-      "modalita": "Domande in ordine cronologico fino alle 16:00 del 31/03/2027.",
-      "note": "La certificazione può dare punteggi premiali in altri bandi.",
+      "modalita": "Domande su ReStart di InfoCamere in ordine cronologico, dalle 10:00 del 21/09/2026 alle 16:00 del 31/03/2027 salvo esaurimento. Prima serve superare il test di autovalutazione online. La certificazione va ottenuta entro il 30/06/2027.",
+      "note": "Il 30/06/2027 è il termine per ottenere la certificazione, non per la domanda. L'istruttoria può durare fino a 90 giorni: presentare presto per non restare senza tempo. Non avviare le attività prima della concessione. La certificazione può dare punteggi premiali in altri bandi.",
       "regime": "De minimis",
       "req": {
         "dim": [
@@ -1946,7 +2235,7 @@
           "NORD"
         ]
       },
-      "scadenza": "2027-06-30",
+      "scadenza": "2027-03-31",
       "sospeso": false,
       "spese": "Consulenza per il percorso di certificazione e audit dell'ente certificatore.",
       "territorio": "Italia",
@@ -1963,10 +2252,10 @@
       "es_agevolazione": "Piano da 24.000 euro (firewall, backup in cloud, antivirus gestito): contributo del 50%, pari a 12.000 euro. Con un piano da 50.000 euro il contributo si ferma al massimo di 20.000 euro; con un piano da 3.500 euro la domanda non è ammessa, perché la spesa minima è 4.000 euro.",
       "es_beneficiari": "Uno studio di architettura associato di Lecce, con partita IVA e fibra a 100 Mbps, vuole proteggere i progetti dei clienti: può partecipare. Non può partecipare un autonomo con una connessione sotto i 30 Mbps, finché non attiva un contratto più veloce.",
       "es_spese": "Ammessi: firewall hardware da 6.000 euro, licenza triennale di backup in cloud da 9.000 euro, configurazione e monitoraggio da 4.000 euro (entro il 30% del piano). Non ammessi: un nuovo portatile per l'ufficio, che è hardware generico, e un corso di sicurezza informatica per i dipendenti.",
-      "link": "https://www.invitalia.it/per-le-imprese/incentivi-e-strumenti",
+      "link": "https://www.mimit.gov.it/it/incentivi/sostegno-alla-domanda-di-servizi-di-cloud-computing-e-cyber-security",
       "livello": "Nazionale",
       "modalita": "Sportello in ordine cronologico di invio fino a esaurimento. Compilazione dal 20/10/2026, invio dalle 12:00 del 10/11/2026 alle 12:00 del 20/01/2027. Una sola domanda per soggetto. SPID/CIE/CNS, PEC e firma digitale.",
-      "note": "Misura a sportello con forte domanda attesa: preparare la domanda in bozza prima del 10/11 e avere già i preventivi dei fornitori iscritti all'elenco MIMIT. Verificare la velocità della connessione del cliente.",
+      "note": "Nelle prime 24 ore erano già arrivate richieste per 90 milioni su 150. Al 28/12/2026 non risultano avvisi di chiusura, ma i fondi possono finire prima del 20/01/2027: controllare il sito Invitalia e inviare subito. Servono preventivi di fornitori iscritti all'elenco MIMIT e la verifica della velocità di connessione. Le domande senza copertura restano sospese e possono decadere.",
       "regime": "De minimis",
       "req": {
         "dim": [
@@ -2015,7 +2304,7 @@
       "link": "https://www.agenziaentrate.gov.it",
       "livello": "Nazionale",
       "modalita": "Invio telematico all'Agenzia delle Entrate dal 3 al 17 gennaio 2027, con importo degli investimenti realizzati, fatture e certificazione del revisore.",
-      "note": "Il mancato invio fa perdere il credito anche se la preventiva è stata trasmessa. Il credito non può superare quello prenotato. Per i nuovi clienti la finestra preventiva è chiusa.",
+      "note": "Il mancato invio fa perdere il credito anche se la preventiva è stata trasmessa. Date possibili di modifica: un emendamento alla legge di bilancio 2027 sposterebbe la finestra al 7-21 gennaio 2027 e il termine degli investimenti al 5/01/2027. L'approvazione finale al Senato è attesa a fine dicembre: finché la legge non è pubblicata valgono le date del 3-17 gennaio. Il 17 è domenica, e secondo alcune fonti il termine slitta a lunedì 18. Il credito non può superare quello prenotato.",
       "regime": "Aiuti a finalità regionale (GBER)",
       "req": {
         "dim": [
